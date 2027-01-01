@@ -272,9 +272,11 @@ body{
 
 .contact-info{
     background:#1E293B;
-    padding:35px;
+    padding:40px;
     border-radius:20px;
     height:100%;
+    text-align:center;
+    margin: 0px auto;
 }
 
 .contact-info h3{
@@ -286,6 +288,7 @@ body{
     align-items:center;
     margin:20px 0;
     color:#CBD5E1;
+    justify-content:center;
 }
 
 .contact-item i{
@@ -294,8 +297,15 @@ body{
     width:40px;
 }
 
+.contact .row {
+    justify-content: center;
+}
+
 .social-icons{
     margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
 }
 
 .social-icons a{
@@ -315,24 +325,6 @@ body{
 .social-icons a:hover{
     transform:translateY(-5px);
     background:#22D3EE;
-}
-
-.form-control{
-    background:#1E293B;
-    border:none;
-    color:white;
-    padding:15px;
-}
-
-.form-control:focus{
-    background:#1E293B;
-    color:white;
-    box-shadow:none;
-    border:1px solid #22D3EE;
-}
-
-.form-control::placeholder{
-    color:#94A3B8;
 }
 
 textarea{
